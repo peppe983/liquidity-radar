@@ -1,87 +1,87 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-31T02:05:29Z",
+  "generated_at": "2027-01-01T02:21:48Z",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}",
-  "as_of_date": "2026-12-31",
+  "as_of_date": "2027-01-01",
   "series": {
     "WALCL": {
-      "raw_value": 6758063.0,
+      "raw_value": 6750637.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 6.758063,
+      "normalized_value": 6.750637,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
     "WTREGEN": {
-      "raw_value": 900374.0,
+      "raw_value": 899430.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 0.900374,
+      "normalized_value": 0.89943,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
     "RRPONTSYD": {
-      "raw_value": 0.6,
+      "raw_value": 22.276,
       "raw_unit": "billions_usd",
-      "normalized_value": 0.0006,
+      "normalized_value": 0.022276,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-30",
+      "observation_date": "2026-12-31",
       "publication_frequency": "daily",
       "is_forward_filled": true
     },
     "WRESBAL": {
-      "raw_value": 2950373.0,
+      "raw_value": 2962022.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 2.950373,
+      "normalized_value": 2.962022,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
     "TREAST": {
-      "raw_value": 4613782.0,
+      "raw_value": 4613931.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 4.613782,
+      "normalized_value": 4.613931,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
     "WSHOMCB": {
-      "raw_value": 1867021.0,
+      "raw_value": 1857060.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 1.867021,
+      "normalized_value": 1.85706,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
     "WSHOSHO": {
-      "raw_value": 6483150.0,
+      "raw_value": 6473338.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 6.48315,
+      "normalized_value": 6.473338,
+      "normalized_unit": "trillions_usd",
+      "observation_date": "2026-12-30",
+      "publication_frequency": "weekly",
+      "is_forward_filled": true
+    },
+    "TLAACBW027SBOG": {
+      "raw_value": 26434.3673,
+      "raw_unit": "billions_usd",
+      "normalized_value": 26.4343673,
       "normalized_unit": "trillions_usd",
       "observation_date": "2026-12-23",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
-    "TLAACBW027SBOG": {
-      "raw_value": 26351.8536,
-      "raw_unit": "billions_usd",
-      "normalized_value": 26.3518536,
-      "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-16",
-      "publication_frequency": "weekly",
-      "is_forward_filled": true
-    },
     "DFII10": {
-      "raw_value": 2.89,
+      "raw_value": 2.9,
       "raw_unit": "percent",
-      "normalized_value": 2.89,
+      "normalized_value": 2.9,
       "normalized_unit": "percent",
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "publication_frequency": "daily",
       "is_forward_filled": true
     },
@@ -95,11 +95,11 @@
       "is_forward_filled": true
     },
     "SOFR": {
-      "raw_value": 4.21,
+      "raw_value": 4.2,
       "raw_unit": "percent",
-      "normalized_value": 4.21,
+      "normalized_value": 4.2,
       "normalized_unit": "percent",
-      "observation_date": "2026-12-29",
+      "observation_date": "2026-12-30",
       "publication_frequency": "daily",
       "is_forward_filled": true
     },
@@ -108,16 +108,16 @@
       "raw_unit": "percent",
       "normalized_value": 4.15,
       "normalized_unit": "percent",
-      "observation_date": "2026-12-31",
+      "observation_date": "2027-01-01",
       "publication_frequency": "daily",
       "is_forward_filled": false
     },
     "WCURCIR": {
-      "raw_value": 2529469.0,
+      "raw_value": 2536459.0,
       "raw_unit": "millions_usd",
-      "normalized_value": 2.529469,
+      "normalized_value": 2.536459,
       "normalized_unit": "trillions_usd",
-      "observation_date": "2026-12-23",
+      "observation_date": "2026-12-30",
       "publication_frequency": "weekly",
       "is_forward_filled": true
     },
@@ -132,62 +132,62 @@
     }
   },
   "derived": {
-    "net_liquidity_trillions": 5.857088999999999,
-    "net_liquidity_30d_change_trillions": 0.03265499999999921,
-    "walcl_wow_change_trillions": 0.008383999999999503,
-    "reserves_trillions": 2.950373,
-    "fed_ust_holdings_trillions": 4.613782,
-    "fed_mbs_holdings_trillions": 1.867021
+    "net_liquidity_trillions": 5.828931000000001,
+    "net_liquidity_30d_change_trillions": 0.0044930000000009684,
+    "walcl_wow_change_trillions": -0.007425999999999711,
+    "reserves_trillions": 2.962022,
+    "fed_ust_holdings_trillions": 4.613931,
+    "fed_mbs_holdings_trillions": 1.85706
   },
   "warnings": [
-    "WALCL: forward-filled from 2026-12-23",
-    "WTREGEN: forward-filled from 2026-12-23",
-    "RRPONTSYD: forward-filled from 2026-12-30",
-    "WRESBAL: forward-filled from 2026-12-23",
-    "TREAST: forward-filled from 2026-12-23",
-    "WSHOMCB: forward-filled from 2026-12-23",
-    "WSHOSHO: forward-filled from 2026-12-23",
-    "TLAACBW027SBOG: forward-filled from 2026-12-16",
-    "DFII10: forward-filled from 2026-12-29",
+    "WALCL: forward-filled from 2026-12-30",
+    "WTREGEN: forward-filled from 2026-12-30",
+    "RRPONTSYD: forward-filled from 2026-12-31",
+    "WRESBAL: forward-filled from 2026-12-30",
+    "TREAST: forward-filled from 2026-12-30",
+    "WSHOMCB: forward-filled from 2026-12-30",
+    "WSHOSHO: forward-filled from 2026-12-30",
+    "TLAACBW027SBOG: forward-filled from 2026-12-23",
+    "DFII10: forward-filled from 2026-12-30",
     "DTWEXBGS: forward-filled from 2026-12-24",
-    "SOFR: forward-filled from 2026-12-29",
-    "WCURCIR: forward-filled from 2026-12-23",
+    "SOFR: forward-filled from 2026-12-30",
+    "WCURCIR: forward-filled from 2026-12-30",
     "SP500: forward-filled from 2026-12-30"
   ],
   "pressure": {
-    "as_of_date": "2026-12-31",
+    "as_of_date": "2027-01-01",
     "spreads_bp": {
-      "sofr_minus_iorb": 6.0
+      "sofr_minus_iorb": 5.0
     },
     "zscore": {
       "sofr_minus_iorb": {
-        "2M": 0.8181,
-        "6M": 1.5391,
-        "1Y": 1.6926,
-        "2Y": 1.1972
+        "2M": 0.5446,
+        "6M": 1.2978,
+        "1Y": 1.4317,
+        "2Y": 1.0334
       }
     },
     "zscore_undefined_reason": {},
     "zscore_window_default": "6M",
     "zscore_threshold": 2.0,
     "srf_usage": {
-      "operation_date": "2026-12-30",
-      "total_accepted_usd": 0.0,
-      "total_accepted_trillions": 0.0,
+      "operation_date": "2026-12-31",
+      "total_accepted_usd": 20500000000.0,
+      "total_accepted_trillions": 0.0205,
       "operation_count": 2,
       "source": "https://markets.newyorkfed.org/api/rp/results/search.json"
     },
     "signals": {
       "sofr_minus_iorb_zscore_triggered": false,
-      "srf_usage_nonzero": false,
-      "pressure_signal_active": false,
+      "srf_usage_nonzero": true,
+      "pressure_signal_active": true,
       "pressure_data_complete": true
     },
-    "level": 2,
-    "level_label": "L2",
+    "level": 3,
+    "level_label": "L3",
     "level_reasons": [
-      "sofr_spread_+6bp",
-      "sofr_persistent_3of3d"
+      "srf_20.5B",
+      "srf_20.5B_critical"
     ],
     "level_data_complete": true,
     "thresholds": {
@@ -204,26 +204,26 @@
     }
   },
   "assessment": {
-    "as_of_date": "2026-12-31",
-    "net_liquidity_30d_change_trillions": 0.03265499999999921,
-    "quantity_direction": "up",
+    "as_of_date": "2027-01-01",
+    "net_liquidity_30d_change_trillions": 0.0044930000000009684,
+    "quantity_direction": "flat",
     "quantity_deadzone_trillions": 0.0148,
-    "pressure_level": 2,
-    "status": "warning",
+    "pressure_level": 3,
+    "status": "critical",
     "status_reasons": [
-      "pressure_L2",
-      "sofr_spread_+6bp",
-      "sofr_persistent_3of3d"
+      "pressure_L3",
+      "srf_20.5B",
+      "srf_20.5B_critical"
     ],
     "decomposition": {
       "window_days": 30,
-      "delta_treast_trillions": 0.026649999999999174,
-      "delta_wtregen_trillions": -0.016239000000000003,
-      "delta_rrpontsyd_trillions": 0.00019499999999999992,
-      "delta_wresbal_trillions": -0.029282999999999948,
-      "delta_walcl_trillions": 0.016611000000000153,
-      "delta_wshomcb_trillions": -0.016443999999999903,
-      "delta_wcurcir_trillions": 0.032613,
+      "delta_treast_trillions": 0.026798999999999573,
+      "delta_wtregen_trillions": -0.01718300000000006,
+      "delta_rrpontsyd_trillions": 0.021875000000000002,
+      "delta_wresbal_trillions": -0.017633999999999705,
+      "delta_walcl_trillions": 0.009185000000000443,
+      "delta_wshomcb_trillions": -0.026405000000000012,
+      "delta_wcurcir_trillions": 0.03960299999999961,
       "primary_driver": "QE",
       "interpretation": "mixed_or_other"
     }
