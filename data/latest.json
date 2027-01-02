@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2027-01-01T02:21:48Z",
+  "generated_at": "2027-01-02T02:22:31Z",
   "source": "https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}",
   "as_of_date": "2027-01-01",
   "series": {
